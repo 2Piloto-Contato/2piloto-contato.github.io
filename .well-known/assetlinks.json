@@ -4,7 +4,10 @@
     "namespace": "android_app",
     "package_name": "com.laxassessor.app",
     "sha256_cert_fingerprints": [
-      "26:F2:F8:2A:76:6B:4D:5C:D6:B0:E8:AD:71:EA:8B:7F:E4:CE:D5:9F:39:D6:7E:D5:0E:56:84:A4:56:AB:0D:5A"
+      "26:F2:F8:2A:76:6B:4D:5C:D6:B0:E8:AD:71:EA:8B:7F:E4:CE:D5:9F:39:D6:7E:D5:0E:56:84:A4:56:AB:0D:5A",
+      "95:DF:DF:76:F2:E3:89:F2:8D:24:EC:4A:C5:A3:CC:88:DB:FD:67:AB:A0:1A:14:5D:08:62:54:F1:07:1C:96:8A",
+      "90:69:75:5A:16:72:36:14:28:4F:25:81:77:E1:AA:00:12:92:C9:30:2E:11:DF:DD:EC:11:0E:60:57:A3:F3:6F",
+      "E0:9C:8A:9F:78:8A:BF:A6:2F:F5:CF:BB:59:4A:34:DA:D3:5F:6D:F6:F8:AB:A7:17:4F:07:28:20:C8:92:57:7F"
     ]
   }
 }]
